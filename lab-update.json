@@ -1,7 +1,7 @@
 {
-  "versionCode": 20641,
-  "versionName": "0.1.20641",
-  "apkUrl": "https://github.com/aydonjosh/airo-pro-updates/releases/download/lab-v0.1.20641/airo-pro-lab.apk",
-  "sha256": "08d63c6b01103fe17fc20c9f6d7d85d8c310c936ecb23b899fd269424f0ce5b8",
+  "versionCode": 20645,
+  "versionName": "0.1.20645",
+  "apkUrl": "https://github.com/aydonjosh/airo-pro-updates/releases/download/lab-v0.1.20645/airo-pro-lab.apk",
+  "sha256": "b47a31a4be8eed67cbb7a7f63d76bf2b0281038cfae1c0cf7c98d4e52a786bba",
   "notes": "Motion curves\nCreate expressive keyframe animations with 12 motion presets, including easing, bounce, elastic and overshoot. Apply curves independently to animated properties and preview changes before confirming.\n\nNested compositions\nCreate compositions from scratch or combine selected clips. Edit individual layers, nest compositions within compositions, and duplicate them independently. Double-tap a composition to open it.\n\nViewport navigation\nPinch to zoom and drag to pan around the preview without affecting the exported video. Switch between viewport navigation and object editing.\n\nProject-wide undo and redo\nUndo and redo edits across the main timeline and nested compositions, with feedback identifying the affected workspace.\n\nEnhanced timeline editing\nPlace text, shapes and compositions on the primary track. Improved floating clip labels and color-coded hidden, muted and locked track indicators.\n\nSimplified editing controls\nAccess media, audio, blank canvases and compositions through a unified Add menu. Improved composition tools and workspace navigation.\n\nBackground removal improvements\nImproved mask alignment and handling of scene changes for more consistent results.\n\nInterface improvements\nImproved media selection on different screen sizes, a responsive update page and automatic update availability checks.\n"
 }
